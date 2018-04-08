@@ -25,7 +25,7 @@ https://help.github.com/articles/creating-and-deleting-branches-within-your-repo
 #### Merge commits from your fork to parent repo
 You will develop within your fork first, and then open a pull request to merge your code to parent repo  
 https://help.github.com/articles/creating-a-pull-request/  
-<img src="https://github.com/hychrisli-org/flight-delay/blob/master/resource/pull-request.png" height="80"/>  
+<img src="https://github.com/hychrisli-org/flight-delay/blob/master/resource/pull-request.png" height="70"/>  
 
 #### Sync with the master branch of the parent repo
 Setup the upstream, so when your for is out of sync, you can update your fork easily  
